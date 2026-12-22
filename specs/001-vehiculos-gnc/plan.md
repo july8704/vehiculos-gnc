@@ -90,7 +90,7 @@ SELECT count(*) AS total, count(distinct placa) AS placas_distintas,
 |---|---|---|
 | `anio` | entero | Vacío si no hay fecha |
 | `mes` | entero, 1 a 12 | Vacío si no hay fecha |
-| `codigo_dane` | texto de 5 dígitos | Conserva el cero inicial (`05001`). `00000` = "Sin dato" |
+| `codigo_dane` | texto de 5 dígitos | Conserva el cero inicial (`05001`). `00000` = "Sin dato" (`SIN DEFINIR` o código sin 5 dígitos) |
 | `estado` | texto | Tal como viene de la fuente |
 | `instalaciones` | entero | |
 
@@ -136,13 +136,13 @@ Una sola página, pensada primero para celular:
 1. Encabezado con la fecha de los datos.
 2. Filtros: año, departamento y estado.
 3. Indicadores: instalaciones del periodo y variación frente al mismo periodo del año anterior.
-4. Línea mensual, con el mes en curso marcado como parcial.
+4. Línea mensual, con el último mes con datos marcado como provisional.
 5. Barras por departamento y tabla de municipios.
 6. Mapa de puntos por municipio.
 7. Distribución por estado.
 8. Fuente, limitaciones y aviso si los datos tienen más de 7 días.
 
-La comparación anual usa solo meses completos: enero al último mes cerrado, contra los mismos meses del año anterior.
+La comparación anual va de enero al mes anterior al último con datos, contra los mismos meses del año anterior. El último mes con datos es provisional porque la fuente llega con retraso.
 
 ## 9. Pruebas
 

@@ -80,7 +80,7 @@ El proyecto se entrega en cuatro etapas. Cada una funciona por sí sola.
 ### Calidad de datos
 
 - **RC-1.** La suma de instalaciones de la tabla es igual al total de registros de la fuente.
-- **RC-2.** Los registros sin fecha o sin municipio se conservan como "Sin dato" y se informa cuántos son.
+- **RC-2.** Los registros sin fecha o sin municipio (incluido el valor `SIN DEFINIR`) se conservan como "Sin dato" y se informa cuántos son.
 - **RC-3.** Cada código DANE corresponde a un solo municipio. Las excepciones se informan.
 - **RC-4.** Si el total cae más de 5 % frente a la extracción anterior, no se publica y se revisa.
 - **RC-5.** Se informa la diferencia entre registros y placas distintas.
@@ -89,7 +89,7 @@ El proyecto se entrega en cuatro etapas. Cada una funciona por sí sola.
 
 - **RD-1.** Responde las cuatro preguntas de la sección 2, con filtros por año, departamento y estado.
 - **RD-2.** Muestra la fecha de actualización, la fuente y sus limitaciones.
-- **RD-3.** Marca como parcial el mes o año en curso y no lo compara con periodos completos.
+- **RD-3.** Marca como provisional el último mes con datos y lo excluye de las comparaciones con años anteriores.
 - **RD-4.** Se lee bien en celular.
 
 ### Power BI y chatbot
@@ -125,9 +125,9 @@ El proyecto se entrega en cuatro etapas. Cada una funciona por sí sola.
 
 | Tema | Situación | Cómo se resuelve |
 |---|---|---|
-| Acceso a la API desde GitHub Actions | Sin comprobar | Primera tarea de la etapa 1 |
-| Significado de `estado` | Solo se ha visto el valor `ACTIVO` en una muestra | Listar los valores y consultar la documentación de la fuente |
-| Una fila puede no ser un vehículo | Puede haber placas repetidas | RC-5. Mientras tanto se habla de "instalaciones", no de "vehículos" |
+| Acceso a la API desde GitHub Actions | Comprobado el 2026-12-22 | Ver [exploracion.md](exploracion.md) |
+| Significado de `estado` | Dos valores: `ACTIVO` e `INACTIVO`, sin definición encontrada | Mostrarlos sin interpretarlos |
+| Una fila puede no ser un vehículo | Hay 1,5 % más registros que placas | RC-5. Mientras tanto se habla de "instalaciones", no de "vehículos" |
 | Tarea programada inactiva | GitHub desactiva las tareas programadas de repos públicos tras 60 días sin actividad | Aviso visible si los datos tienen más de 7 días |
 | Cambios en la fuente | Pueden renombrar columnas | La validación falla sin tocar los últimos datos buenos |
 

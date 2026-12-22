@@ -4,9 +4,9 @@ Derivadas de [plan.md](plan.md), aprobado el 2026-12-22. Cubren las etapas 1 y 2
 
 ## Bloque A. Prueba de acceso y exploración
 
-- [ ] **A1.** Flujo mínimo que consulta el total de registros desde GitHub Actions. *Si falla, el trabajo se detiene aquí.*
-- [ ] **A2.** Listar los valores de `estado`, los registros sin fecha o municipio, los duplicados y las excepciones de código DANE.
-- [ ] **A3.** Registrar los hallazgos en `exploracion.md` y ajustar la especificación o el plan si hace falta.
+- [x] **A1.** Flujo mínimo que consulta el total de registros desde GitHub Actions. *Si falla, el trabajo se detiene aquí.*
+- [x] **A2.** Listar los valores de `estado`, los registros sin fecha o municipio, los duplicados y las excepciones de código DANE.
+- [x] **A3.** Registrar los hallazgos en `exploracion.md` y ajustar la especificación o el plan si hace falta.
 
 ## Bloque B. Extracción (RE, RP)
 
