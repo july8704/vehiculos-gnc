@@ -1,6 +1,6 @@
 # Plan técnico 001: Conversiones a gas natural vehicular en Colombia
 
-- **Estado:** borrador, pendiente de aprobación
+- **Estado:** aprobado el 2026-12-22
 - **Especificación:** [spec.md](spec.md), aprobada el 2026-12-22
 - **Alcance de este plan:** etapas 1 (extracción) y 2 (dashboard HTML) en detalle. Las etapas 3 y 4 tendrán su propio plan cuando la tabla publicada sea estable.
 

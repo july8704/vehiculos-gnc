@@ -1,0 +1,19 @@
+name: Explorar fuente
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/explorar.py
+      - .github/workflows/explorar.yml
+
+permissions:
+  contents: read
+
+jobs:
+  explorar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/explorar.py
