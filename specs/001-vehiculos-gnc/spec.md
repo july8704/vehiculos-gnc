@@ -1,6 +1,6 @@
 # Especificación 001: Conversiones a gas natural vehicular en Colombia
 
-- **Estado:** borrador, pendiente de aprobación
+- **Estado:** aprobada el 2026-12-22
 - **Autor:** Julio César Correa Archibold
 - **Fecha:** 2026-12-22
 - **Ciclo SDD:** **especificación** → plan técnico → tareas → implementación
@@ -137,6 +137,6 @@ El proyecto se entrega en cuatro etapas. Cada una funciona por sí sola.
 |---|---|---|
 | D-1 | Descartar placa, VIN y chip | Aprobada |
 | D-2 | Extracción diaria con GitHub Actions | Aprobada |
-| D-3 | Publicar por mes, no por día | Propuesta |
-| D-4 | Dashboard en GitHub Pages | Propuesta |
+| D-3 | Publicar por mes, no por día | Aprobada |
+| D-4 | Dashboard en GitHub Pages | Aprobada |
 | D-5 | Tecnología del chatbot | Se decide antes de la etapa 4 |
