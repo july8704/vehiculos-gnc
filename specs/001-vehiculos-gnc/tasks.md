@@ -33,5 +33,5 @@ Derivadas de [plan.md](plan.md), aprobado el 2026-12-22. Cubren las etapas 1 y 2
 ## Bloque E. Cierre
 
 - [x] **E1.** README con capturas, fuente y cómo ejecutarlo.
-- [ ] **E2.** Actualizar el enlace en el perfil.
+- [x] **E2.** Actualizar el enlace en el perfil.
 - [ ] **E3.** Revisar los criterios de aceptación de las etapas 1 y 2.
