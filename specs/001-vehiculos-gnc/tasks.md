@@ -10,17 +10,17 @@ Derivadas de [plan.md](plan.md), aprobado el 2026-12-22. Cubren las etapas 1 y 2
 
 ## Bloque B. Extracción (RE, RP)
 
-- [ ] **B1.** `api.py`: consultas, paginación, límite de tiempo y reintentos.
-- [ ] **B2.** `transformar.py`: tipos, código DANE de 5 dígitos y "Sin dato".
-- [ ] **B3.** `validar.py`: reglas RC-1 a RC-5 y RP-3.
-- [ ] **B4.** `actualizar.py`: orquesta, usa carpeta temporal y detecta si hubo cambios.
-- [ ] **B5.** Pruebas unitarias y de fallo.
+- [x] **B1.** `api.py`: consultas, paginación, límite de tiempo y reintentos.
+- [x] **B2.** `transformar.py`: tipos, código DANE de 5 dígitos y "Sin dato".
+- [x] **B3.** `validar.py`: reglas RC-1 a RC-5 y RP-3.
+- [x] **B4.** `actualizar.py`: orquesta, usa carpeta temporal y detecta si hubo cambios.
+- [x] **B5.** Pruebas unitarias y de fallo.
 
 ## Bloque C. Automatización
 
-- [ ] **C1.** `actualizar.yml`: horario diario, botón manual y commit solo si hay cambios.
-- [ ] **C2.** Primera ejecución real y comparación con el total de la API.
-- [ ] **C3.** Eliminar el flujo de prueba del bloque A.
+- [x] **C1.** `actualizar.yml`: horario diario, botón manual y commit solo si hay cambios.
+- [x] **C2.** Primera ejecución real y comparación con el total de la API.
+- [x] **C3.** Eliminar el flujo de prueba del bloque A.
 
 ## Bloque D. Dashboard
 

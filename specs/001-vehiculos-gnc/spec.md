@@ -100,12 +100,12 @@ El proyecto se entrega en cuatro etapas. Cada una funciona por sí sola.
 
 ## 6. Criterios de aceptación
 
-**Etapa 1**
+**Etapa 1** (cumplida el 2026-12-23)
 
-- [ ] Una ejecución en GitHub Actions termina bien y publica la tabla y los metadatos.
-- [ ] El total publicado coincide con el conteo de la API en ese momento.
-- [ ] La prueba de privacidad pasa y falla cuando se le agrega a propósito una columna `placa`.
-- [ ] Con una respuesta de error simulada, los datos anteriores quedan intactos.
+- [x] Una ejecución en GitHub Actions termina bien y publica la tabla y los metadatos.
+- [x] El total publicado coincide con el conteo de la API en ese momento.
+- [x] La prueba de privacidad pasa y falla cuando se le agrega a propósito una columna `placa`.
+- [x] Con una respuesta de error simulada, los datos anteriores quedan intactos.
 
 **Etapa 2**
 

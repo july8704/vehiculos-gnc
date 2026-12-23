@@ -33,3 +33,4 @@ Entre enero y octubre hay 8.974 registros en 2026 y 14.498 en 2025: 38,1 % menos
 2. **"Sin dato".** La fuente no usa vacíos sino `SIN DEFINIR`. La transformación convierte ese valor y los códigos que no tengan 5 dígitos en `00000`.
 3. **Estado.** Son solo dos valores. Su significado no está documentado en lo consultado, así que el dashboard los muestra sin interpretarlos.
 4. **Instalaciones, no vehículos.** Hay placas repetidas, así que se mantiene el término "instalaciones".
+5. **La fuente corrige su historia.** Entre el 22 y el 23 de diciembre el total bajó de 82.183 a 82.166, con ajustes en años anteriores. Por eso cada ejecución vuelve a leer todo el periodo, y el historial de Git de `data/` deja ver cada corrección.
