@@ -28,10 +28,10 @@ Derivadas de [plan.md](plan.md), aprobado el 2026-12-22. Cubren las etapas 1 y 2
 - [x] **D2.** Línea mensual, barras por departamento, tabla de municipios y distribución por estado.
 - [x] **D3.** Mapa por municipio.
 - [x] **D4.** Fuente, limitaciones y aviso de datos con más de 7 días.
-- [ ] **D5.** Publicar en GitHub Pages y comparar los totales con `instalaciones.csv`.
+- [x] **D5.** Publicar en GitHub Pages y comparar los totales con `instalaciones.csv`.
 
 ## Bloque E. Cierre
 
-- [ ] **E1.** README con capturas, fuente y cómo ejecutarlo.
+- [x] **E1.** README con capturas, fuente y cómo ejecutarlo.
 - [ ] **E2.** Actualizar el enlace en el perfil.
 - [ ] **E3.** Revisar los criterios de aceptación de las etapas 1 y 2.
