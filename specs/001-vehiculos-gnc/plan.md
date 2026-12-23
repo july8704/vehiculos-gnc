@@ -104,7 +104,7 @@ SELECT count(*) AS total, count(distinct placa) AS placas_distintas,
 
 Si un código trae varios nombres o coordenadas, se usa la combinación con más registros y la excepción queda en los metadatos.
 
-**`metadatos.json`**: fecha de extracción, total de la fuente, placas distintas, última instalación, registros sin fecha, registros sin municipio y excepciones de DANE.
+**`metadatos.json`**: fecha de la última actualización con cambios, total de la fuente, placas distintas, última instalación, registros sin fecha, registros sin municipio y excepciones de DANE.
 
 Es un modelo en estrella: `instalaciones` es la tabla de hechos y `municipios` la dimensión. Power BI lo puede usar sin transformaciones.
 
@@ -123,9 +123,10 @@ La fecha de extracción cambia todos los días, así que RE-5 compara solo el co
 
 ## 7. Automatización
 
-- **Horario:** 11:00 UTC (6:00 a. m. en Colombia). La actualización de la fuente observada fue cerca de las 06:20 UTC.
+- **Horario:** 11:07 UTC (6:07 a. m. en Colombia), fuera de la hora en punto para evitar demoras de GitHub. La actualización de la fuente observada fue cerca de las 06:20 UTC.
 - **A demanda:** botón manual en la pestaña Actions.
 - **Permisos:** solo escritura de contenido en este repositorio. No se necesitan claves.
+- **Caída legítima mayor a 5 %:** la ejecución manual tiene una opción para aceptarla tras revisarla.
 - **Pasos:** pruebas → extracción → validación → commit si hay cambios.
 - **Aviso de fallo:** el correo que GitHub envía por defecto al dueño.
 
