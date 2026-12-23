@@ -24,10 +24,10 @@ Derivadas de [plan.md](plan.md), aprobado el 2026-12-22. Cubren las etapas 1 y 2
 
 ## Bloque D. Dashboard
 
-- [ ] **D1.** Estructura, filtros e indicadores.
-- [ ] **D2.** Línea mensual, barras por departamento, tabla de municipios y distribución por estado.
-- [ ] **D3.** Mapa por municipio.
-- [ ] **D4.** Fuente, limitaciones y aviso de datos con más de 7 días.
+- [x] **D1.** Estructura, filtros e indicadores.
+- [x] **D2.** Línea mensual, barras por departamento, tabla de municipios y distribución por estado.
+- [x] **D3.** Mapa por municipio.
+- [x] **D4.** Fuente, limitaciones y aviso de datos con más de 7 días.
 - [ ] **D5.** Publicar en GitHub Pages y comparar los totales con `instalaciones.csv`.
 
 ## Bloque E. Cierre

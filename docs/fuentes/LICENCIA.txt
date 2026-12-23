@@ -1,0 +1,5 @@
+Playfair Display: Copyright 2017 The Playfair Display Project Authors
+(https://github.com/clauseggers/Playfair-Display), Reserved Font Name "Playfair Display".
+IBM Plex Sans e IBM Plex Mono: Copyright IBM Corp., Reserved Font Name "Plex".
+
+Con licencia SIL Open Font License 1.1: https://openfontlicense.org

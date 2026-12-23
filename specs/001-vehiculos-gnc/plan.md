@@ -145,6 +145,10 @@ Una sola página, pensada primero para celular:
 
 La comparación anual va de enero al mes anterior al último con datos, contra los mismos meses del año anterior. El último mes con datos es provisional porque la fuente llega con retraso.
 
+**Tema visual:** el de las publicaciones de LinkedIn del autor. Fondo blanco cuadriculado, azul noche `#16233a`, rojo ladrillo `#a8322b` para el énfasis, azul acero `#2f5d8a` y ocre `#b9781a` para los datos; Playfair Display e IBM Plex, servidas desde el propio sitio.
+
+**Publicación:** `publicar.yml` une `docs/` y `data/` y los despliega en GitHub Pages cuando cambia el dashboard o termina una actualización de datos.
+
 ## 9. Pruebas
 
 - **Unitarias:** transformación y cada validación, con respuestas de API inventadas (sin placas reales).

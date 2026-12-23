@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El ritmo del gas vehicular en Colombia</title>
+<meta name="description" content="Instalaciones de gas natural vehicular en Colombia por mes, departamento y municipio, con datos abiertos que se actualizan a diario.">
+<meta property="og:title" content="El ritmo del gas vehicular en Colombia">
+<meta property="og:description" content="Instalaciones por mes, departamento y municipio, con datos abiertos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%2316233a' d='M2 9h3v5H2z'/%3E%3Cpath fill='%232f5d8a' d='M6.5 6h3v8h-3z'/%3E%3Cpath fill='%23a8322b' d='M11 2h3v12h-3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="pagina">
+  <header>
+    <p class="cintillo"><a href="https://github.com/july8704">Julio César Correa · Ingeniero de datos</a><span>Datos abiertos · GNCV</span></p>
+    <h1>El ritmo del <em>gas vehicular</em></h1>
+    <p class="entrada">Instalaciones de gas natural comprimido en vehículos de Colombia, mes a mes y municipio a municipio, desde 2022.</p>
+    <p class="fecha" id="fecha"></p>
+  </header>
+
+  <p class="aviso" id="aviso" role="status" hidden></p>
+  <noscript><p class="aviso">Esta página necesita JavaScript para mostrar los datos.</p></noscript>
+
+  <main id="contenido" hidden>
+    <form class="filtros" id="filtros" aria-label="Filtros">
+      <label>Año <select id="f-anio"></select></label>
+      <label>Departamento <select id="f-depto"></select></label>
+      <label>Estado <select id="f-estado"></select></label>
+      <button type="reset">Limpiar</button>
+    </form>
+
+    <p class="titular" id="titular" aria-live="polite"></p>
+    <dl class="cifras" id="cifras"></dl>
+
+    <section>
+      <h2>Mes a mes</h2>
+      <p class="nota" id="nota-mes"></p>
+      <div class="grafico" id="g-mes"></div>
+      <details><summary>Ver la tabla de meses</summary><div class="desliza" id="t-mes"></div></details>
+    </section>
+
+    <div class="dos">
+      <section>
+        <h2>Departamentos</h2>
+        <p class="nota" id="nota-depto"></p>
+        <div id="g-depto"></div>
+      </section>
+      <section>
+        <h2>El mapa</h2>
+        <p class="nota" id="nota-mapa"></p>
+        <div class="grafico" id="g-mapa"></div>
+      </section>
+    </div>
+
+    <section>
+      <h2>Municipios</h2>
+      <p class="nota" id="nota-muni"></p>
+      <div class="desliza" id="t-muni"></div>
+      <button type="button" id="mas-muni"></button>
+    </section>
+
+    <section>
+      <h2>Estado del registro</h2>
+      <p class="nota" id="nota-estado"></p>
+      <div id="g-estado"></div>
+    </section>
+
+    <section class="lectura">
+      <h2>Cómo leer estos datos</h2>
+      <ul>
+        <li><strong>Son instalaciones registradas, no todo el parque a gas.</strong> La fuente empieza en 2022, así que no incluye los vehículos convertidos antes.</li>
+        <li><strong>Un registro no siempre es un vehículo distinto.</strong> <span id="duplicados"></span></li>
+        <li><strong>El último mes con datos es provisional.</strong> La fuente llega con retraso. Ese mes se muestra, pero no entra en las comparaciones.</li>
+        <li><strong>Una caída reciente puede ser real o un retraso en el reporte.</strong> La fuente no permite distinguirlo.</li>
+        <li><strong>La fuente no define los estados «Activo» e «Inactivo».</strong> Aquí se muestran sin interpretarlos.</li>
+        <li><strong>No se descargan placas, VIN ni chips.</strong> Los datos se piden ya agregados.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p class="firma">Make your data talk.</p>
+    <p>Fuente: <a href="https://www.datos.gov.co/d/5ue6-jtmx">datos.gov.co, conjunto 5ue6-jtmx</a> · <a href="https://github.com/july8704/vehiculos-gnc">Código y datos agregados</a> · Contorno del país: Natural Earth</p>
+  </footer>
+</div>
+<div class="globo" id="globo" role="tooltip" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

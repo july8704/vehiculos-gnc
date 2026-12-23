@@ -1,0 +1,39 @@
+name: Publicar dashboard
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/publicar.yml"]
+  # Los commits de datos los hace el propio flujo y no disparan "push".
+  workflow_run:
+    workflows: ["Actualizar datos"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  publicar:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: mkdir sitio && cp -r docs/. sitio/ && cp -r data sitio/data
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: sitio
+      - id: pagina
+        uses: actions/deploy-pages@v4
