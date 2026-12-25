@@ -2,9 +2,9 @@ import { MESES, MESES_LARGOS, agrupar, leerCsv, periodo, preparar, suma, variaci
 
 const $ = id => document.getElementById(id);
 const num = n => n.toLocaleString("es-CO", { useGrouping: "always" });
-const pct = (x, d = 1) => (x * 100).toLocaleString("es-CO", { minimumFractionDigits: d, maximumFractionDigits: d }) + " %";
+const pct = (x, d = 1) => (x * 100).toLocaleString("es-CO", { minimumFractionDigits: d, maximumFractionDigits: d }) + "\u00a0%";
 const signo = c => c === null ? "n. c." : (Math.abs(c) < 0.0005 ? "" : c > 0 ? "+" : "−") + pct(Math.abs(c));
-const parte = x => x > 0 && x < 0.0005 ? "< 0,1 %" : pct(x);
+const parte = x => x > 0 && x < 0.0005 ? "<\u00a00,1\u00a0%" : pct(x);
 const capital = t => t[0].toUpperCase() + t.slice(1).toLowerCase();
 const plural = (n, uno, varios) => `${num(n)} ${n === 1 ? uno : varios}`;
 
